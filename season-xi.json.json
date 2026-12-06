@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "revision": 2,
+  "updated": "2026-12-14T09:00:00-03:00",
+  "seasonXI": [
+    {
+      "season": 2026,
+      "galaDate": "2026-12-14",
+      "durationDays": 14,
+      "formation": "4-3-3",
+      "lineup": [
+        { "slot": "GK", "baseId": "udc-castellon", "boost": 6, "club": "Universidad de Chile" },
+        { "slot": "LB", "baseId": "uc-mena", "boost": 5 },
+        { "slot": "LCB", "baseId": "udc-zaldivia", "boost": 5 },
+        { "slot": "RCB", "baseId": "pal-roco", "boost": 5 },
+        { "slot": "RB", "baseId": "udc-hormazabal", "boost": 5 },
+        { "slot": "LCM", "baseId": "udc-aranguiz", "boost": 6 },
+        { "slot": "CM", "baseId": "cc-vidal", "boost": 7 },
+        { "slot": "RCM", "baseId": "uc-medel", "boost": 6 },
+        { "slot": "LW", "baseId": "uch-vargas", "boost": 6 },
+        { "slot": "ST", "baseId": "uc-zampedri", "boost": 7 },
+        { "slot": "RW", "baseId": "cc-correa", "boost": 6 }
+      ]
+    }
+  ]
+}
